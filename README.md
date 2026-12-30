@@ -21,7 +21,7 @@ npm run dev
 npm run build
 ```
 
-The build writes to `docs/`, which is the folder GitHub Pages serves.
+The build writes to `dist/`. GitHub Pages publishes it through the workflow in `.github/workflows/deploy.yml`.
 
 ## Where things live
 
