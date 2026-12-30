@@ -5,8 +5,10 @@
 :root {
   --bg: #0a0b0d;
   --ink: #f5f5f3;
+  --body: #c9cfd4;
   --muted: #8e959b;
   --accent: #d8ff4a;
+  --line: rgba(255, 255, 255, 0.13);
 }
 
 html {
@@ -21,14 +23,21 @@ body {
   font-feature-settings: 'ss01' on, 'cv05' on;
 }
 
+/* Numbers line up in one family. */
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* The one label style: sentence case, readable, never small caps. */
+.label {
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
 ::selection {
   background: var(--accent);
   color: #0a0b0d;
-}
-
-.font-serif {
-  font-family: 'Instrument Serif', Georgia, serif;
-  font-weight: 400;
 }
 
 @media (prefers-reduced-motion: reduce) {
